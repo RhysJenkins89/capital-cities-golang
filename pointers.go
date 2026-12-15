@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
 	// i, j := 42, 2701
@@ -15,9 +17,9 @@ func main() {
 	// fmt.Println("*p:", *p)
 	// // This will print the value at the address of i.
 	// // Note that the * can be used in two ways. If it used before a type, *int, the whole thing represents a type. It is a pointer type with int as the base.
-	// // If a * is used before a variable, *p, it is an operator that returns the value at which the pointer is pointing. This is called dereferencing. From Gemini: In computer programming, dereferencing means accessing or modifying the actual data stored at the memory location or target that a pointer or reference points to.
+	// // If a * is used before a variable, *p, it is an operator that returns the value at which the pointer is pointing. This is called dereferencing. In programming, dereferencing means accessing or modifying the actual data stored at the memory location to which a pointer is pointing.
 
-	userFirstName := "DeezNuts"
+	userFirstName := "Rhys"
 	fmt.Println("userFirstName:", userFirstName)
 	fmt.Println("&userFirstName:", &userFirstName)
 
@@ -25,4 +27,10 @@ func main() {
 	fmt.Println("pointer:", pointer)
 
 	fmt.Println("*pointer:", *pointer)
+
+	// Note that we could change the value of whatever a pointer is pointing to. For example:
+	// *pointer = "Wyatt"
+	// fmt.Println(userFirstName)
+	// This would, of course, be the same as the following:
+	// userFirstName = "Wyatt"
 }
