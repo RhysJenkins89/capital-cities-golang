@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-func main() {
+func pointersTest() {
 	// i, j := 42, 2701
 	// fmt.Println("i:", i, "j:", j)
 	// fmt.Println("&i:", &i, "&j:", &j)
@@ -34,3 +34,11 @@ func main() {
 	// This would, of course, be the same as the following:
 	// userFirstName = "Wyatt"
 }
+
+// Notes:
+
+// Go is a statically-typed language, meaning that types must be declared expicitly or inferred.
+// Go is strongly-typed. Only certain operations may be performed on certain data types. Come back to this.
+// Go is a compiled language. The Go compiler produces an executable file, a .exe file, which can then run without the Go source code or the Go compiler.
+// A Go package is a folder containing Go files. A collection of packages is a Module. Note the first line of this file. This indicates that this file is part of the main package. In order to start the program, the compiler will look for a function named in the main package. The current main function is found in the main.go file.
+// Note that the go.mod file contains the name of the module, capital-cities-golang, and the Go version. External modules that the project uses will also live in this folder.
