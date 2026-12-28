@@ -21,6 +21,7 @@ func main() {
 		go dbCall(i)
 		// Notes for next time:
 		// How would I make these calls go in order? I still want the speed -- the total execution time is roughly two seconds -- but I want the items to be placed into the results slice in order. "id1", "id2", "id3", and so on. I might have to use channels.
+		// Be able to explain concurrency and paralessism.
 	}
 	wg.Wait()
 	fmt.Printf("\nTotal execution time: %v", time.Since(timeZero))
